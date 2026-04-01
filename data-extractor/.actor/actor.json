@@ -1,0 +1,17 @@
+{
+    "actorSpecification": 1,
+    "name": "data-extractor",
+    "title": "data-extractor",
+    "description": "data-extractor",
+    "version": "0.0",
+    "meta": {
+        "templateId": "ai-generated-actor",
+        "generatedBy": "big-pickle"
+    },
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "dockerfile": "../Dockerfile"
+}
