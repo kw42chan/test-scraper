@@ -1,0 +1,5 @@
+{
+  "location": "Hong Kong",
+  "textQuery": "gym OR fitness center",
+  "maxItems": 1000
+}

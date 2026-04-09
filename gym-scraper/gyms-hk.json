@@ -1,0 +1,280 @@
+[
+  {
+    "name": "Anytime Fitness Mong Kok",
+    "address": "3/F, Pakpolee Commercial Centre, 1 Sai Yeung Choi St S, Mong Kok, Hong Kong",
+    "phone": "6121 5220",
+    "rating": 4.9,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Anytime Fitness Heng On",
+    "address": "Shop No. 406, Heng On Commercial Centre, 1 Hang Kam St, Ma On Shan, Hong Kong",
+    "phone": "6121 0607",
+    "rating": 5,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Anytime Fitness Tseung Kwan O",
+    "address": "Shop 204, Level, Park Central Tower 2, Tong Tak St, Tseung Kwan O, Hong Kong",
+    "phone": "6121 8103",
+    "rating": 4.8,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Anytime Fitness Wan Chai",
+    "address": "1/F OfficePlus@Wan Chai, 303 Hennessy Rd, Wan Chai, Hong Kong",
+    "phone": "9889 0272",
+    "rating": 4.3,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Gym Town",
+    "address": "2/F, On Hing Building, 1 On Hing Terrace, Central, Hong Kong",
+    "phone": "9243 5772",
+    "rating": 4.4,
+    "hours": "Monday: 6:00 AM – 11:00 PM, Tuesday: 6:00 AM – 11:00 PM, Wednesday: 6:00 AM – 11:00 PM, Thursday: 6:00 AM – 11:00 PM, Friday: 6:00 AM – 11:00 PM, Saturday: 6:00 AM – 11:00 PM, Sunday: 8:00 AM – 10:00 PM"
+  },
+  {
+    "name": "Anytime Fitness Tsz Wan Shan",
+    "address": "Shop 703B-D, 704A, 706A, 7/F, Tsz Wan Shan Shopping Centre, Tsz Wan Shan, Hong Kong",
+    "phone": "6121 9527",
+    "rating": 4.9,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "ONYX by GO24 Fitness - Taikoo Place",
+    "address": "Suite 1709-13, 17/F, FWD Tower, Taikoo Place, 979 King's Rd, Quarry Bay, Hong Kong",
+    "phone": "6778 1898",
+    "rating": 4.5,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "GO24 Fitness Lai Chi Kok",
+    "address": "Unit B 6/F D2 Place One No9 Cheung Yee Street Cheung Sha Wan, Lai Chi Kok, Hong Kong",
+    "phone": "6778 5553",
+    "rating": 4.9,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Anytime Fitness Tsim Sha Tsui",
+    "address": "1/F & 2/F, 20 Granville Rd, Tsim Sha Tsui, Hong Kong",
+    "phone": "6121 2783",
+    "rating": 4.8,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Square Fitness Tai Wai",
+    "address": "1/F, Cheung Fung Mansion, 16 Chik Shun St, Tai Wai, Hong Kong",
+    "phone": "6847 2897",
+    "rating": 4.1,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Square Fitness Whampoa",
+    "address": "Shop 8D, G/F, Deli Place, Whampoa Garden, 8 Tak Fung St, Hung Hom, Hong Kong",
+    "phone": "5607 8837",
+    "rating": 4.4,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "SNAP FITNESS 24/7 | Shatin ‧ 沙田",
+    "address": "瀝源街6號 瀝源廣場1樓 RB1號舖, Sha Tin, Hong Kong",
+    "phone": "5288 2091",
+    "rating": 4.6,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Anytime Fitness Tsing Yi",
+    "address": "501B, 5th Floor, Cheung Fat Plaza Cheug Fat Estate, 6 Tam Kon Shan Rd, Tsing Yi, Hong Kong",
+    "phone": "6121 3180",
+    "rating": 4.8,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Gin or Gym Fitness (Central)",
+    "address": "2/F, Tack Building, 50 Gilman St, Central, Hong Kong",
+    "phone": "6856 7605",
+    "rating": 5,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Anytime Fitness Leung King",
+    "address": "L329 - L331, Level, No.31, 3 Tin King Rd, Tuen Mun, Hong Kong",
+    "phone": "6121 1521",
+    "rating": 4.7,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "PURE Fitness One Hennessy",
+    "address": "1/F & 2/F One Hennessy, 1 Hennessy Rd, Wan Chai, Hong Kong",
+    "phone": "8102 0812",
+    "rating": 3.8,
+    "hours": "Monday: 6:00 AM – 12:00 AM, Tuesday: 6:00 AM – 12:00 AM, Wednesday: 6:00 AM – 12:00 AM, Thursday: 6:00 AM – 12:00 AM, Friday: 6:00 AM – 12:00 AM, Saturday: 6:00 AM – 12:00 AM, Sunday: 8:00 AM – 10:00 PM"
+  },
+  {
+    "name": "Anytime Fitness Ho Man Tin",
+    "address": "Shop F42B, 1/F, Oi Man Plaza, 60 Chung Hau St, Ho Man Tin, Hong Kong",
+    "phone": "6121 0713",
+    "rating": 4.9,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "PURE Fitness Kinwick Centre",
+    "address": "3/F, 32 Hollywood Rd, Central, Hong Kong",
+    "phone": "2180 8088",
+    "rating": 3.5,
+    "hours": "Monday: 6:00 AM – 12:00 AM, Tuesday: 6:00 AM – 12:00 AM, Wednesday: 6:00 AM – 12:00 AM, Thursday: 6:00 AM – 12:00 AM, Friday: 6:00 AM – 12:00 AM, Saturday: 6:00 AM – 12:00 AM, Sunday: 8:00 AM – 10:00 PM"
+  },
+  {
+    "name": "SPACE Fitness Centre",
+    "address": "Hong Kong, Tsim Sha Tsui, Austin Rd W, 1號, International Commerce Centre (ICC), Unit 2003 Level 20",
+    "phone": "2730 1618",
+    "rating": 4.5,
+    "hours": "Monday: 6:00 AM – 10:00 PM, Tuesday: 6:00 AM – 10:00 PM, Wednesday: 6:00 AM – 10:00 PM, Thursday: 6:00 AM – 10:00 PM, Friday: 6:00 AM – 10:00 PM, Saturday: 8:00 AM – 6:00 PM, Sunday: Closed"
+  },
+  {
+    "name": "PURE Fitness Manulife Place",
+    "address": "1/F & 2/F Manulife Place, 348 Kwun Tong Rd, Ngau Tau Kok, Hong Kong",
+    "phone": "8105 5888",
+    "rating": 4.3,
+    "hours": "Monday: 6:00 AM – 12:00 AM, Tuesday: 6:00 AM – 12:00 AM, Wednesday: 6:00 AM – 12:00 AM, Thursday: 6:00 AM – 12:00 AM, Friday: 6:00 AM – 12:00 AM, Saturday: 6:00 AM – 12:00 AM, Sunday: 8:00 AM – 10:00 PM"
+  },
+  {
+    "name": "24/7 Fitness Kam Sheung Road",
+    "address": "Hong Kong, Kam Tin, 吉慶圍 236 號盈匯坊M舖 Block M, The Richfield, 236 Kat Hing Wai, Kam Tin",
+    "phone": "5202 7247",
+    "rating": 5,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "V-Fit 24 (Fitness Center)",
+    "address": "Hong Kong, Kwai Chung, Kwai Wing Rd, 30-34號Edge103號舖",
+    "phone": "6619 2517",
+    "rating": 5,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "24/7 Fitness Tsing Yi Second Branch",
+    "address": "Shop 210, 2/F, 31-33 Tsing King Rd, Tsing Yi, Hong Kong",
+    "phone": "5523 6247",
+    "rating": 4.5,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "EFX24 屯門（龍門站）",
+    "address": "Shop G01A, The Esplanade, 101 Yip Wong Rd, Tuen Mun, Hong Kong",
+    "phone": "6597 7773",
+    "rating": 4.9,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "24/7 FITNESS Tuen Mun",
+    "address": "Hong Kong, 屯門河興街10A號大興花園二期商場1樓",
+    "phone": "6282 3247",
+    "rating": 4.6,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Snap Fitness 24/7 Kwai Hing",
+    "address": "Shop No.12, 3/F, Sun Kwai Hing Plaza, 3樓12號舖, 新葵興廣場, 166-174 Hing Fong Rd, Kwai Chung, Hong Kong",
+    "phone": "5388 0848",
+    "rating": 4.7,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "SNAP FITNESS 24/7 | Fanling ‧ 粉嶺",
+    "address": "Shop 2, G/F, Ka Fuk Shopping Ctr, 8 Chi Ka Ln, Fanling, Hong Kong",
+    "phone": "9290 9238",
+    "rating": 5,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "24/7 Fitness 洪水橋",
+    "address": "Hong Kong, 洪水橋洪元路1 號High ParkB4-B9",
+    "phone": "9882 0247",
+    "rating": 5,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "SNAP FITNESS 24/7 | Tsuen Wan ‧ 荃灣",
+    "address": "Shop 301-306, 3/F, Laneway, 88 Chuen Lung St, Tsuen Wan, Hong Kong",
+    "phone": "6609 0867",
+    "rating": 4.7
+  },
+  {
+    "name": "DC FITNESS CLUB",
+    "address": "Hong Kong, Sheung Shui, San Fung Ave, 81號1樓後座",
+    "phone": "6081 8386",
+    "rating": 5,
+    "hours": "Monday: 12:00 – 9:00 PM, Tuesday: 12:00 – 9:00 PM, Wednesday: 12:00 – 9:00 PM, Thursday: 12:00 – 9:00 PM, Friday: 12:00 – 9:00 PM, Saturday: 10:00 AM – 7:00 PM, Sunday: 10:00 AM – 7:00 PM"
+  },
+  {
+    "name": "Fit24-Yuen Long",
+    "address": "Hong Kong, Yuen Long, Sai Ching St, 23號富達廣場地下31-39號",
+    "phone": "9277 8689",
+    "rating": 2.4,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Nonstop 24 Fitness",
+    "address": "Tai Pak Tin St, Shek Lei, Hong Kong",
+    "phone": "9168 3739",
+    "rating": 3.6,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Luen Bong Fitness Center",
+    "address": "On Ting Building, Yuen Long, Hong Kong",
+    "phone": "3689 5973",
+    "rating": 5,
+    "hours": "Monday: 10:00 AM – 11:00 PM, Tuesday: 10:00 AM – 11:00 PM, Wednesday: 10:00 AM – 11:00 PM, Thursday: 10:00 AM – 11:00 PM, Friday: 10:00 AM – 11:00 PM, Saturday: 10:00 AM – 11:00 PM, Sunday: 10:00 AM – 3:00 PM"
+  },
+  {
+    "name": "24/7 Fitness 元朗第三分店",
+    "address": "Hong Kong, Yuen Long, Ma Tin Rd, 80號, Springdale Villas Block 3, 5號地下",
+    "phone": "6822 3247",
+    "rating": 4.9,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "24/7 Fitness Tuen Mun Third Branch",
+    "address": "Hong Kong, 屯門屯門鄉事會路88號, The Parkville, 地下連一樓12A及12B舖",
+    "phone": "5223 0247",
+    "rating": 4.5,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "24/7 Fitness Sheung Shui",
+    "address": "Hong Kong, Sheung Shui, 天平邨天平商場地下123A號舖 Shop 123 A, G/F, TinPing Shopping Centre, Tin Ping Estate",
+    "phone": "9143 8247",
+    "rating": 4.6,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "24/7 Fitness Tin Shui Wai Second Branch",
+    "address": "Hong Kong, Tin Shui Wai, Tin Shui Rd, 71-77號, 1/F, 113F號舖 Shop 113F, 1/F, Tin Chak Shopping Centre, Tin Chak Estate, 71-77 Tin Shui Road",
+    "phone": "6263 4247",
+    "rating": 4.7,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Anytime Fitness Yuen Long",
+    "address": "2/F, Cheong Yu Building, 143-151 Castle Peak Rd - Yuen Long, Yuen Long, Hong Kong",
+    "phone": "6115 4829",
+    "rating": 4.5,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Square Fitness Shatin",
+    "address": "Hong Kong, City One - Shatin, HK 新界 沙田 Shop 138-140, 1/F, Fortune",
+    "rating": 4,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  },
+  {
+    "name": "Anytime Fitness Yiu On",
+    "address": "L201A, 2 Hang Hong St, Ma On Shan, Hong Kong",
+    "phone": "6121 8863",
+    "rating": 5,
+    "hours": "Monday: Open 24 hours, Tuesday: Open 24 hours, Wednesday: Open 24 hours, Thursday: Open 24 hours, Friday: Open 24 hours, Saturday: Open 24 hours, Sunday: Open 24 hours"
+  }
+]

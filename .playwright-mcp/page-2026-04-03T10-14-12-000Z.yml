@@ -1,0 +1,533 @@
+- generic [ref=e3]:
+  - link "openrice" [ref=e4] [cursor=pointer]:
+    - /url: /zh/poi-feature/1775210633761
+  - banner [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e11] [cursor=pointer]: 香港 | 繁
+      - generic [ref=e14]:
+        - link "更新餐廳資料" [ref=e15] [cursor=pointer]:
+          - /url: /zh/hongkong/reports
+        - link "商戶專區" [ref=e16] [cursor=pointer]:
+          - /url: https://biz.openrice.com/hk/zh/index
+          - text: 商戶專區
+    - navigation [ref=e18]:
+      - generic [ref=e19]:
+        - link [ref=e21] [cursor=pointer]:
+          - /url: /zh/hongkong
+          - img [ref=e22]
+        - generic [ref=e23]:
+          - link "搵餐廳" [ref=e26] [cursor=pointer]:
+            - /url: /zh/hongkong/explore
+            - generic [ref=e29]: 搵餐廳
+          - generic [ref=e35] [cursor=pointer]: 旅遊．訂座
+          - link "OpenJobs" [ref=e38] [cursor=pointer]:
+            - /url: https://www.openjobs.com.hk
+            - generic [ref=e40]: OpenJobs
+        - generic [ref=e50]: 餐廳 + 地區/地址, 菜式/食品…
+        - button [ref=e51] [cursor=pointer]
+        - link [ref=e53] [cursor=pointer]:
+          - /url: /zh/hongkong/restaurants-map
+  - main [ref=e58]:
+    - generic [ref=e60]:
+      - navigation [ref=e63]:
+        - link "主頁" [ref=e64] [cursor=pointer]:
+          - /url: /zh/hongkong
+        - link "餐廳" [ref=e66] [cursor=pointer]:
+          - /url: /zh/hongkong/restaurants
+        - link "香港" [ref=e68] [cursor=pointer]:
+          - /url: /zh/hongkong
+        - link "油麻地" [ref=e70] [cursor=pointer]:
+          - /url: /zh/hongkong/restaurants?districtId=2011
+        - link "點心到 (鴻星大廈)" [ref=e72] [cursor=pointer]:
+          - /url: /zh/hongkong/r-%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83-r791584/
+      - generic [ref=e73]:
+        - generic [ref=e74]:
+          - img "點心到 (鴻星大廈)" [ref=e76] [cursor=pointer]
+          - generic [ref=e77]:
+            - generic [ref=e78]: 點心到 (鴻星大廈)
+            - generic [ref=e79]: Dim Sum Here (Hung Hsing Building)
+            - generic [ref=e80]:
+              - generic [ref=e81]:
+                - link "油麻地" [ref=e82] [cursor=pointer]:
+                  - /url: /zh/hongkong/restaurants/district/%E6%B2%B9%E9%BA%BB%E5%9C%B0
+                  - text: 油麻地
+                - text: "|"
+              - generic [ref=e84]:
+                - link "$51-100" [ref=e85] [cursor=pointer]:
+                  - /url: /zh/hongkong/restaurants?priceRangeId=2
+                - text: "|"
+              - generic [ref=e86]:
+                - link "港式" [ref=e87] [cursor=pointer]:
+                  - /url: /zh/hongkong/restaurants/cuisine/%E6%B8%AF%E5%BC%8F
+                - text: /
+              - link "點心" [ref=e89] [cursor=pointer]:
+                - /url: /zh/hongkong/restaurants/dish/%E9%BB%9E%E5%BF%83
+            - generic [ref=e91]:
+              - link "281 13 9" [ref=e92] [cursor=pointer]:
+                - /url: /zh/hongkong/r-%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83-r791584/reviews
+                - generic [ref=e95]: "281"
+                - generic [ref=e98]: "13"
+                - generic [ref=e101]: "9"
+              - generic [ref=e102]:
+                - link [ref=e103] [cursor=pointer]:
+                  - /url: /zh/hongkong/review/write/791584
+                - link [ref=e104] [cursor=pointer]:
+                  - /url: /zh/hongkong/media/photo/upload/791584
+                - generic [ref=e113] [cursor=pointer]: 6K
+        - generic [ref=e115]:
+          - link "概要" [ref=e116] [cursor=pointer]:
+            - /url: /zh/hongkong/r-%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83-r791584/
+            - generic [ref=e117]: 概要
+          - link "食評 (324)" [ref=e119] [cursor=pointer]:
+            - /url: /zh/hongkong/r-%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83-r791584/reviews
+            - generic [ref=e120]: 食評 (324)
+          - link "影片/相片 (2946)" [ref=e122] [cursor=pointer]:
+            - /url: /zh/hongkong/r-%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83-r791584/photos
+            - generic [ref=e123]: 影片/相片 (2946)
+          - link "餐牌" [ref=e125] [cursor=pointer]:
+            - /url: /zh/hongkong/menu/791584/takeaway?source=poiDetail
+            - generic [ref=e126]: 餐牌
+      - generic [ref=e131]:
+        - generic [ref=e132]:
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic [ref=e136] [cursor=pointer]:
+                - generic [ref=e137]: 地址
+                - generic [ref=e139]: 油麻地彌敦道484號鴻星大廈地舖
+                - generic [ref=e141]: 港鐵油麻地站 C 出口, 步行約2分鐘
+                - link "所有分店(2)" [ref=e143]:
+                  - /url: /zh/hongkong/restaurants?chainId=10007141&chainName=%E9%BB%9E%E5%BF%83%E5%88%B0%20%28%E6%89%80%E6%9C%89%E5%88%86%E5%BA%97%29
+                  - generic [ref=e145]: 所有分店(2)
+              - generic [ref=e147]:
+                - generic [ref=e148]: 電話號碼
+                - generic [ref=e149]: "52628465"
+              - generic [ref=e151]:
+                - generic [ref=e152]: 營業時間
+                - generic [ref=e155]:
+                  - generic [ref=e156]: 星期一至日
+                  - generic [ref=e158]: 08:00 - 22:00
+            - generic [ref=e162]:
+              - generic [ref=e163]: 付款方式
+              - generic [ref=e164]: Visa, Master, AlipayHK, 支付寶, 現金, 八達通, PayMe
+            - generic [ref=e165] [cursor=pointer]: 收起
+            - link "更新餐廳資料" [ref=e168] [cursor=pointer]:
+              - /url: /zh/hongkong/reports/791584
+          - link "商戶專區" [ref=e169] [cursor=pointer]:
+            - /url: https://biz.openrice.com/hk/zh/index
+          - generic [ref=e170]: 以上資料只供參考, 請與餐廳確認詳情。
+        - generic [ref=e171]:
+          - link "1% $回贈 外賣自取" [ref=e173] [cursor=pointer]:
+            - /url: https://s.openrice.com/QrbB081GC00
+            - img [ref=e174]
+            - generic [ref=e175]:
+              - text: 1%
+              - text: $回贈
+            - generic [ref=e177]: 外賣自取
+          - generic [ref=e178]:
+            - generic [ref=e179]:
+              - generic [ref=e180]:
+                - generic [ref=e181]: 相片/影片
+                - generic [ref=e182]:
+                  - link [ref=e183] [cursor=pointer]:
+                    - /url: /zh/hongkong/r-%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83-r791584/photos/videos
+                  - link [ref=e185] [cursor=pointer]:
+                    - /url: /zh/hongkong/r-%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83-r791584/photos/all
+                  - link [ref=e186] [cursor=pointer]:
+                    - /url: /zh/hongkong/r-%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83-r791584/photos/all
+                  - link [ref=e187] [cursor=pointer]:
+                    - /url: /zh/hongkong/r-%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83-r791584/photos/all
+                  - link "+ 2.9K" [ref=e188] [cursor=pointer]:
+                    - /url: /zh/hongkong/r-%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83-r791584/photos/all
+                    - generic [ref=e189]: + 2.9K
+              - generic [ref=e190]:
+                - generic [ref=e191]: 餐牌/外賣紙
+                - generic [ref=e192]:
+                  - link "By 點心到 By 點心到" [ref=e193] [cursor=pointer]:
+                    - /url: /zh/hongkong/r-%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83-r791584/photos/menu
+                    - img "By 點心到" [ref=e194]
+                    - generic [ref=e196]: By 點心到
+                  - link "By 點心到 By 點心到" [ref=e197] [cursor=pointer]:
+                    - /url: /zh/hongkong/r-%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83-r791584/photos/menu
+                    - img "By 點心到" [ref=e198]
+                    - generic [ref=e200]: By 點心到
+                  - link [ref=e201] [cursor=pointer]:
+                    - /url: /zh/hongkong/r-%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83-r791584/photos/menu
+                  - link "+ 68" [ref=e202] [cursor=pointer]:
+                    - /url: /zh/hongkong/menu/791584/takeaway?poiCallName=%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83&source=poiDetail
+                    - generic [ref=e203]: + 68
+            - generic [ref=e204]:
+              - generic [ref=e205]: 食家推介
+              - generic [ref=e206]:
+                - link "黑金流沙包 黑金流沙包" [ref=e207] [cursor=pointer]:
+                  - /url: /zh/hongkong/dish/%E9%BB%91%E9%87%91%E6%B5%81%E6%B2%99%E5%8C%85-%E9%BB%9E%E5%BF%83%E5%88%B0-%E9%B4%BB%E6%98%9F%E5%A4%A7%E5%BB%88-d448067
+                  - img "黑金流沙包" [ref=e208]
+                  - generic [ref=e210]: 黑金流沙包
+                - link "蝦餃 蝦餃" [ref=e211] [cursor=pointer]:
+                  - /url: /zh/hongkong/dish/%E8%9D%A6%E9%A4%83-%E9%BB%9E%E5%BF%83%E5%88%B0-%E9%B4%BB%E6%98%9F%E5%A4%A7%E5%BB%88-d449198
+                  - img "蝦餃" [ref=e212]
+                  - generic [ref=e214]: 蝦餃
+                - link "燒賣 燒賣" [ref=e215] [cursor=pointer]:
+                  - /url: /zh/hongkong/dish/%E7%87%92%E8%B3%A3-%E9%BB%9E%E5%BF%83%E5%88%B0-%E9%B4%BB%E6%98%9F%E5%A4%A7%E5%BB%88-d449200
+                  - img "燒賣" [ref=e216]
+                  - generic [ref=e218]: 燒賣
+                - link "醬皇金錢肚 醬皇金錢肚" [ref=e219] [cursor=pointer]:
+                  - /url: /zh/hongkong/dish/%E9%86%AC%E7%9A%87%E9%87%91%E9%8C%A2%E8%82%9A-%E9%BB%9E%E5%BF%83%E5%88%B0-%E9%B4%BB%E6%98%9F%E5%A4%A7%E5%BB%88-d460391
+                  - img "醬皇金錢肚" [ref=e220]
+                  - generic [ref=e222]: 醬皇金錢肚
+                - generic [ref=e224] [cursor=pointer]: + 14
+          - generic [ref=e227]:
+            - generic [ref=e229]: 食評 (324)
+            - generic [ref=e231]:
+              - generic [ref=e232]:
+                - generic [ref=e233]:
+                  - link "skyummy" [ref=e235] [cursor=pointer]:
+                    - /url: /zh/user/363d1165-f2d8-4cff-b9e8-710c5524e705/
+                    - img "skyummy" [ref=e236]
+                  - generic [ref=e238]:
+                    - generic [ref=e240]:
+                      - img [ref=e241]
+                      - link "遊客先會幫襯嘅點心店" [ref=e242] [cursor=pointer]:
+                        - /url: /zh/hongkong/review/%E9%81%8A%E5%AE%A2%E5%85%88%E6%9C%83%E5%B9%AB%E8%A5%AF%E5%98%85%E9%BB%9E%E5%BF%83%E5%BA%97-e6298680
+                    - generic [ref=e243]:
+                      - generic [ref=e245]: skyummy
+                      - generic [ref=e246]: 等級3
+                      - generic [ref=e247]: 2026-01-18
+                      - generic [ref=e248]: 485 瀏覽
+                  - generic [ref=e250] [cursor=pointer]: 關注
+                - generic [ref=e252]:
+                  - generic [ref=e253]:
+                    - text: 諗住近近地飲茶食點心見到有咁多正評所以嚟一試一試就知真偽
+                    - img [ref=e254]
+                    - text: 籠仔鳳爪排骨飯特色就係有個大點心籠墊底有塊荷葉，但飯冇荷葉香普通鳳爪排骨扮高檔拎個籠嚟serve你咁解叉燒腸腸粉皮厚到以為食緊麻糬餡少得可憐簡單嚟講呢碟係蒸叉燒麻糬豬膶燒賣喺其他店心點、茶樓比較少見點一籠試試豬膶唔新鮮、又乾又硬呢籠嘢簡直係大伏金錢肚唔新鮮，醬汁亦都唔濃唔香只可以話大把點心鋪、茶樓做得比呢度好食客大部分都係遊客，本地人唔想中伏就要避雷，唔好比「大量正評」矇騙
+                    - img [ref=e255]
+                    - text: …
+                    - link "查看更多" [ref=e257] [cursor=pointer]:
+                      - /url: /zh/hongkong/review/%E9%81%8A%E5%AE%A2%E5%85%88%E6%9C%83%E5%B9%AB%E8%A5%AF%E5%98%85%E9%BB%9E%E5%BF%83%E5%BA%97-e6298680
+                  - link [ref=e258] [cursor=pointer]:
+                    - /url: /zh/hongkong/review/%E9%81%8A%E5%AE%A2%E5%85%88%E6%9C%83%E5%B9%AB%E8%A5%AF%E5%98%85%E9%BB%9E%E5%BF%83%E5%BA%97-e6298680
+                - generic [ref=e261]: 以上食評乃用戶個人意見 , 並不代表OpenRice之觀點。
+                - generic [ref=e262]:
+                  - generic [ref=e265] [cursor=pointer]: 讚好
+                  - generic [ref=e268] [cursor=pointer]: 分享
+                  - generic [ref=e271] [cursor=pointer]: 檢舉
+              - generic [ref=e272]:
+                - generic [ref=e273]:
+                  - link "apb7v9v66ysd" [ref=e275] [cursor=pointer]:
+                    - /url: /zh/user/ce3c462b-5711-40f5-9157-c0f8c5d9a4dd/
+                    - img "apb7v9v66ysd" [ref=e276]
+                  - generic [ref=e278]:
+                    - generic [ref=e280]:
+                      - img [ref=e281]
+                      - link "油麻地排隊王" [ref=e282] [cursor=pointer]:
+                        - /url: /zh/hongkong/review/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E6%8E%92%E9%9A%8A%E7%8E%8B-e6289127
+                    - generic [ref=e283]:
+                      - generic [ref=e285]: apb7v9v66ysd
+                      - generic [ref=e286]: 等級3
+                      - generic [ref=e287]: 2026-01-12
+                      - generic [ref=e288]: 471 瀏覽
+                  - generic [ref=e290] [cursor=pointer]: 關注
+                - generic [ref=e292]:
+                  - generic [ref=e293]:
+                    - text: 出品一如既往嘅好好好鍾意食蝦餃蝦餃裏面啲蝦係好實淨好大嚿嘅！燒賣都好好食，燒賣上邊有好大粒嘅鮮蝦然後有個菠菜蝦餃，價錢又抵一籠有三粒潮州粉果搭配豉油同埋辣油食有好地道嘅香港🇭🇰道牛肉球肉質鮮嫩，咬落去好好食平時有friend住喺油麻地一般見面都會約嚟點心度食，因為呢度環境正可以坐得舒服～同埋呢佢而家喺網上仲有得買coupon可以減$20，計埋落嚟有幾抵食吓，最緊要坐得舒服！環境衛生都OK嘅，出品又唔會差…
+                    - link "查看更多" [ref=e295] [cursor=pointer]:
+                      - /url: /zh/hongkong/review/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E6%8E%92%E9%9A%8A%E7%8E%8B-e6289127
+                  - link [ref=e296] [cursor=pointer]:
+                    - /url: /zh/hongkong/review/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E6%8E%92%E9%9A%8A%E7%8E%8B-e6289127
+                - generic [ref=e301]: 以上食評乃用戶個人意見 , 並不代表OpenRice之觀點。
+                - generic [ref=e302]:
+                  - generic [ref=e305] [cursor=pointer]: 讚好
+                  - generic [ref=e308] [cursor=pointer]: 分享
+                  - generic [ref=e311] [cursor=pointer]: 檢舉
+              - generic [ref=e312]:
+                - generic [ref=e313]:
+                  - link "歌地雪花" [ref=e315] [cursor=pointer]:
+                    - /url: /zh/user/94f92510-9a5c-4f9e-b4c7-c51d1d144bad/
+                    - img "歌地雪花" [ref=e316]
+                  - generic [ref=e318]:
+                    - generic [ref=e320]:
+                      - img [ref=e321]
+                      - link "😋美味的燉湯" [ref=e322] [cursor=pointer]:
+                        - /url: /zh/hongkong/review/%E7%BE%8E%E5%91%B3%E7%9A%84%E7%87%89%E6%B9%AF-e6278397
+                    - generic [ref=e323]:
+                      - generic [ref=e325]: 歌地雪花
+                      - generic [ref=e326]: 等級4
+                      - generic [ref=e327]: 2025-12-30
+                      - generic [ref=e328]: 410 瀏覽
+                  - generic [ref=e330] [cursor=pointer]: 關注
+                - generic [ref=e332]:
+                  - generic [ref=e333]:
+                    - text: 今日去開油麻地，經過見到這間餐廳除咗有點心食，仲有燉湯飲，於是就決定入去食個飯。沙參玉竹燉土雞湯清潤溫和，藥材香氣滲入湯中，既補氣又不失鮮味。黑蒜螺片燉肉排湯則口感層次豐富，黑蒜的微甜與螺片的鮮味交融，濃郁而不膩。籠仔臘味飯熱氣騰騰，一上桌香氣撲鼻，油潤的臘腸、臘肉滲入米飯，荷葉香氣尤為吸引。沙薑汁燴鮮淮山口感粉糯帶脆，沙薑的辛香提味自然，令清淡的淮山多了一份滋味。壓軸的榴槤雪媚娘外軟糯、內香濃，榴槤果肉香馥四溢，帶有淡淡的奶油清香。…
+                    - link "查看更多" [ref=e335] [cursor=pointer]:
+                      - /url: /zh/hongkong/review/%E7%BE%8E%E5%91%B3%E7%9A%84%E7%87%89%E6%B9%AF-e6278397
+                  - link [ref=e336] [cursor=pointer]:
+                    - /url: /zh/hongkong/review/%E7%BE%8E%E5%91%B3%E7%9A%84%E7%87%89%E6%B9%AF-e6278397
+                - generic [ref=e337]: 以上食評乃用戶個人意見 , 並不代表OpenRice之觀點。
+                - generic [ref=e338]:
+                  - generic [ref=e341] [cursor=pointer]: "1"
+                  - generic [ref=e344] [cursor=pointer]: 分享
+                  - generic [ref=e347] [cursor=pointer]: 檢舉
+              - generic [ref=e348]:
+                - generic [ref=e349]:
+                  - link "Wai Cheung30" [ref=e351] [cursor=pointer]:
+                    - /url: /zh/user/05f2f733-b6a4-40dc-92a9-cbdf638911b6/
+                    - img "Wai Cheung30" [ref=e352]
+                  - generic [ref=e354]:
+                    - generic [ref=e356]:
+                      - img [ref=e357]
+                      - link "新鮮熱辣點心🥧" [ref=e358] [cursor=pointer]:
+                        - /url: /zh/hongkong/review/%E6%96%B0%E9%AE%AE%E7%86%B1%E8%BE%A3%E9%BB%9E%E5%BF%83-e6266356
+                    - generic [ref=e359]:
+                      - generic [ref=e361]: Wai Cheung30
+                      - generic [ref=e362]: 等級4
+                      - generic [ref=e363]: 2025-12-15
+                      - generic [ref=e364]: 487 瀏覽
+                  - generic [ref=e366] [cursor=pointer]: 關注
+                - generic [ref=e368]:
+                  - generic [ref=e369]:
+                    - text: 在油麻地搵食，見到有間點心到，跟老友都好耐冇品嘗過點心，一於進入嘆下一壺2件囉。蝦餃及燒賣（各4粒/籠）， 都有各2粒/籠， 但我係鐘意食，梗係要多2粒啦。即叫即蒸熱辣辣，蝦餃皮薄餡靚，蝦肉鮮爽脆，燒賣有彈性，2樣都好食。香脆明蝦紅米腸及韭王鮮蝦腸粉，蝦🍤大隻彈爽，腸粉皮滑滑的，認真唔錯。潮州粉果及鮮蝦菠菜餃，餃皮咬落有煙韌感，餡料新鮮熱辣。黑金流沙包，內餡的流沙奶黃，爆漿美味。白灼菜心，新鮮份量足夠，健康之選。…
+                    - link "查看更多" [ref=e371] [cursor=pointer]:
+                      - /url: /zh/hongkong/review/%E6%96%B0%E9%AE%AE%E7%86%B1%E8%BE%A3%E9%BB%9E%E5%BF%83-e6266356
+                  - link [ref=e372] [cursor=pointer]:
+                    - /url: /zh/hongkong/review/%E6%96%B0%E9%AE%AE%E7%86%B1%E8%BE%A3%E9%BB%9E%E5%BF%83-e6266356
+                - generic [ref=e373]: 以上食評乃用戶個人意見 , 並不代表OpenRice之觀點。
+                - generic [ref=e374]:
+                  - generic [ref=e377] [cursor=pointer]: 讚好
+                  - generic [ref=e380] [cursor=pointer]: 分享
+                  - generic [ref=e383] [cursor=pointer]: 檢舉
+              - generic [ref=e384]:
+                - generic [ref=e385]:
+                  - link "hkfoodie.jooo" [ref=e387] [cursor=pointer]:
+                    - /url: /zh/user/96294f35-f705-4a57-807f-9535bdbcc86b/
+                    - img "hkfoodie.jooo" [ref=e388]
+                  - generic [ref=e390]:
+                    - generic [ref=e392]:
+                      - img [ref=e393]
+                      - link "📍油麻地抵食款式多既點心店｜點心到 (๑❛౪❛๑)" [ref=e394] [cursor=pointer]:
+                        - /url: /zh/hongkong/review/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E6%8A%B5%E9%A3%9F%E6%AC%BE%E5%BC%8F%E5%A4%9A%E6%97%A2%E9%BB%9E%E5%BF%83%E5%BA%97-%E9%BB%9E%E5%BF%83%E5%88%B0-%E0%B9%91-%E0%B9%91-e6256563
+                    - generic [ref=e395]:
+                      - generic [ref=e397]: hkfoodie.jooo
+                      - generic [ref=e398]: 等級4
+                      - generic [ref=e399]: 2025-12-05
+                      - generic [ref=e400]: 466 瀏覽
+                  - generic [ref=e402] [cursor=pointer]: 關注
+                - generic [ref=e404]:
+                  - generic [ref=e405]:
+                    - text: 其實有時收工想食點心😁這家店從店名開始就非常讓人感覺非常實在😋沒有花裡胡哨的噱頭，每一籠都是踏踏實實的好味道，是那種隨時路過吃一頓都會覺得滿足的街坊食堂😍🌟紅皮脆米腸 紅米磨成的腸粉皮軟糯Q彈🥰中間夾著酥脆的網皮和鮮蝦餡🦐一口咬下去，層次感極其豐富，外軟內酥，口感拿捏得剛剛好(¯▽¯)👍完全不油膩。🌟醬皇金錢肚 金錢肚非常厚實🐮蜂窩吸滿了濃郁的醬汁。蒸得很入味，軟爛適中🤭保有嚼勁但不會咬不動，底下墊的蘿蔔也很清甜。🌟鴨絲竹炭包 麵皮鬆軟有麵香😊裡面的鴨絲餡料鹹甜適口，醬香濃郁，熱騰騰掰開的時候香氣撲鼻🦆很有特色的一款包點。🌟懷舊朱潤燒賣 第一次吃豬潤燒賣哈哈🐽豬潤沒有任何異味😚厚切大塊頂在最上面，蒸得剛剛好斷生，嫩滑爽口，配上底下的肉餡🥹非常有記憶點~🌟晶瑩鮮蝦餃 飲茶必點的標竿😆皮薄透亮🦐真的做到了「晶瑩」二字。裡面包著整隻大蝦仁，咬下去爽脆爆汁，鮮甜度滿分🥰是那種老少皆宜的不出錯選擇。🌟籠仔金銀蒜海蝦飯 這是今天的「主食」擔當🦐一上桌蒜香四溢，海蝦肉鋪滿蒸籠，緊實彈牙(∩^o^)⊃🍤最精華的是底下的飯，吸飽了蒜油和海鮮的湯汁，每一粒米都鮮味十足😁份量也很有誠意。人均：$50+·評分🪄 (滿分5🍑)味道：🍑🍑🍑🍑環境：🍑🍑🍑🍑性價比：🍑🍑🍑🍑服務態度：🍑🍑🍑🍑🍑回頭率：🍑🍑🍑🍑·📍佐敦廟街286-298號華志大廈地下6-8號舖🚇港鐵佐敦站 C2 出口, 步行約3分鐘…
+                    - link "查看更多" [ref=e407] [cursor=pointer]:
+                      - /url: /zh/hongkong/review/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E6%8A%B5%E9%A3%9F%E6%AC%BE%E5%BC%8F%E5%A4%9A%E6%97%A2%E9%BB%9E%E5%BF%83%E5%BA%97-%E9%BB%9E%E5%BF%83%E5%88%B0-%E0%B9%91-%E0%B9%91-e6256563
+                  - link [ref=e408] [cursor=pointer]:
+                    - /url: /zh/hongkong/review/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E6%8A%B5%E9%A3%9F%E6%AC%BE%E5%BC%8F%E5%A4%9A%E6%97%A2%E9%BB%9E%E5%BF%83%E5%BA%97-%E9%BB%9E%E5%BF%83%E5%88%B0-%E0%B9%91-%E0%B9%91-e6256563
+                - generic [ref=e409]: 以上食評乃用戶個人意見 , 並不代表OpenRice之觀點。
+                - generic [ref=e410]:
+                  - generic [ref=e413] [cursor=pointer]: 讚好
+                  - generic [ref=e416] [cursor=pointer]: 分享
+                  - generic [ref=e419] [cursor=pointer]: 檢舉
+            - link "顯示全部324篇食評" [ref=e420] [cursor=pointer]:
+              - /url: /zh/hongkong/r-%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83-r791584/reviews
+              - text: 顯示全部324篇食評
+          - generic [ref=e422]:
+            - generic [ref=e423]: 你可能感興趣的
+            - generic [ref=e424]:
+              - link "得豐點心 油麻地" [ref=e425] [cursor=pointer]:
+                - /url: https://s.openrice.com/QrbS03tOB00
+                - img [ref=e426]
+                - generic [ref=e427]: 得豐點心
+                - generic [ref=e428]: 油麻地
+              - link "凱日精品粤菜館 油麻地" [ref=e429] [cursor=pointer]:
+                - /url: https://s.openrice.com/QrbS05y65W0
+                - img [ref=e430]
+                - generic [ref=e431]: 凱日精品粤菜館
+                - generic [ref=e432]: 油麻地
+              - link "Amazing 特上海鮮晚市套餐低至5折 Amazing" [ref=e433] [cursor=pointer]:
+                - /url: https://www.openrice.com/zh/hongkong/coupon/%e6%b2%b9%e9%ba%bb%e5%9c%b0-Amazing/379299?regionId=0
+                - img [ref=e434]
+                - generic [ref=e435]: Amazing 特上海鮮晚市套餐低至5折
+                - generic [ref=e436]: Amazing
+              - link "惠顧$300（不含酒水）可以$8加購雜錦拼盤或韭菜豬紅 金和潮菜" [ref=e437] [cursor=pointer]:
+                - /url: https://www.openrice.com/zh/hongkong/coupon/%e6%b2%b9%e9%ba%bb%e5%9c%b0-%e9%87%91%e5%92%8c%e6%bd%ae%e8%8f%9c/331731?regionId=0
+                - img [ref=e438]
+                - generic [ref=e439]: 惠顧$300（不含酒水）可以$8加購雜錦拼盤或韭菜豬紅
+                - generic [ref=e440]: 金和潮菜
+  - contentinfo [ref=e441]:
+    - generic [ref=e442]:
+      - generic [ref=e443]:
+        - generic [ref=e444]:
+          - generic [ref=e447]:
+            - generic [ref=e448]: "59"
+            - generic [ref=e449]: 城市
+          - generic [ref=e452]:
+            - generic [ref=e453]: 1,419,523
+            - generic [ref=e454]: 餐廳
+          - generic [ref=e457]:
+            - generic [ref=e458]: 9,621,705
+            - generic [ref=e459]: 會員
+          - generic [ref=e462]:
+            - generic [ref=e463]: 5,470,668
+            - generic [ref=e464]: 食評
+          - generic [ref=e467]:
+            - generic [ref=e468]: 41,943,617
+            - generic [ref=e469]: 相片
+          - generic [ref=e472]:
+            - generic [ref=e473]: 84,855,062
+            - generic [ref=e474]: 收藏
+        - generic [ref=e475]:
+          - link [ref=e476] [cursor=pointer]:
+            - /url: https://www.facebook.com/OpenRiceHK
+          - link [ref=e477] [cursor=pointer]:
+            - /url: https://www.instagram.com/openrice_hk/
+          - link [ref=e478] [cursor=pointer]:
+            - /url: https://www.youtube.com/user/OpenRiceHK
+          - link [ref=e479] [cursor=pointer]:
+            - /url: https://mewe.com/p/openricehongkong
+      - generic [ref=e482]:
+        - generic [ref=e483]:
+          - generic [ref=e487]:
+            - generic [ref=e488]: OpenRice
+            - link [ref=e489] [cursor=pointer]:
+              - /url: https://itunes.apple.com/us/app/id310663323?mt=8
+            - link [ref=e490] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.openrice.android
+            - link [ref=e491] [cursor=pointer]:
+              - /url: https://appgallery.cloud.huawei.com/uowap/index.html#/detailApp/C100291355?detailType=&subsource=C100291355&referrer=&s=&shareFrom=&v=&shareTo=&source=appshare&id=&locale=en_US&channelId=
+          - generic [ref=e495]:
+            - link "OpenRice Biz" [ref=e496] [cursor=pointer]:
+              - /url: https://biz.openrice.com/hk/zh/index
+              - generic [ref=e497]: OpenRice Biz
+            - link [ref=e498] [cursor=pointer]:
+              - /url: https://itunes.apple.com/hk/app/openrice-biz/id1086545170?mt=8
+            - link [ref=e499] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.openrice.business
+          - generic [ref=e501]:
+            - link "餐廳管理系統" [ref=e503] [cursor=pointer]:
+              - /url: https://biz.openrice.com/hk/zh/restaurants/rms
+            - link "推廣宣傳" [ref=e505] [cursor=pointer]:
+              - /url: https://biz.openrice.com/hk/zh/restaurants/advertising
+            - link "訂座" [ref=e507] [cursor=pointer]:
+              - /url: https://biz.openrice.com/hk/zh/restaurants/booking
+            - link "餐飲券" [ref=e509] [cursor=pointer]:
+              - /url: https://biz.openrice.com/hk/zh/restaurants/voucher
+            - link "遙距排隊" [ref=e511] [cursor=pointer]:
+              - /url: https://biz.openrice.com/hk/zh/restaurants/queuing
+            - link "堂食點餐" [ref=e513] [cursor=pointer]:
+              - /url: https://biz.openrice.com/hk/zh/restaurants/dine-in
+            - link "外賣自取" [ref=e515] [cursor=pointer]:
+              - /url: https://biz.openrice.com/hk/zh/restaurants/takeaway
+            - link "招聘平台" [ref=e517] [cursor=pointer]:
+              - /url: https://biz.openrice.com/hk/zh/restaurants/recruitment
+            - link "聚合支付" [ref=e519] [cursor=pointer]:
+              - /url: https://biz.openrice.com/hk/zh/restaurants/payment
+        - generic [ref=e520]:
+          - generic [ref=e521]:
+            - generic [ref=e522]: 飲食
+            - list [ref=e523]:
+              - listitem [ref=e524]:
+                - link "新餐廳" [ref=e525] [cursor=pointer]:
+                  - /url: /zh/hongkong/restaurants?conditionId=2005
+              - listitem [ref=e526]:
+                - link "排行榜" [ref=e527] [cursor=pointer]:
+                  - /url: /zh/hongkong/restaurant/ranking.htm?type=0&duration=0
+              - listitem [ref=e528]:
+                - link "餐飲券" [ref=e529] [cursor=pointer]:
+                  - /url: /zh/hongkong/vouchers
+              - listitem [ref=e530]:
+                - link "優惠券" [ref=e531] [cursor=pointer]:
+                  - /url: /zh/hongkong/coupon/index.htm
+              - listitem [ref=e532]:
+                - link "飲食誌" [ref=e533] [cursor=pointer]:
+                  - /url: /zh/hongkong/restaurant/article/index.htm
+              - listitem [ref=e534]:
+                - link "開飯頭條" [ref=e535] [cursor=pointer]:
+                  - /url: https://campaign.openrice.com/activities
+              - listitem [ref=e536]:
+                - link "食譜" [ref=e537] [cursor=pointer]:
+                  - /url: /zh/hongkong/recipe/index.htm
+              - listitem [ref=e538]:
+                - link "提供餐廳資料" [ref=e539] [cursor=pointer]:
+                  - /url: /zh/hongkong/restaurant/report_step1.htm
+          - generic [ref=e540]:
+            - generic [ref=e541]: 特集
+            - list [ref=e542]:
+              - listitem [ref=e543]:
+                - link "自助餐" [ref=e544] [cursor=pointer]:
+                  - /url: /zh/hongkong/directory/buffet
+              - listitem [ref=e545]:
+                - link "火鍋" [ref=e546] [cursor=pointer]:
+                  - /url: /zh/hongkong/directory/hotpot
+              - listitem [ref=e547]:
+                - link "包場Party" [ref=e548] [cursor=pointer]:
+                  - /url: /zh/hongkong/directory/party
+          - generic [ref=e549]:
+            - generic [ref=e550]: 食評
+            - list [ref=e551]:
+              - listitem [ref=e552]:
+                - link "寫食評" [ref=e553] [cursor=pointer]:
+                  - /url: /zh/hongkong/review/write
+            - generic [ref=e554]: 食家
+            - list [ref=e555]:
+              - listitem [ref=e556]:
+                - link "我的OpenRice" [ref=e557] [cursor=pointer]:
+                  - /url: "/zh/hongkong/myopenrice/index.htm "
+              - listitem [ref=e558]:
+                - link "晉級階梯" [ref=e559] [cursor=pointer]:
+                  - /url: https://www.openrice.com/info/newmembertiers/index.html?utm_campaign=newmembertiers&utm_medium=web&utm_source=footer&utm_content=tc&utm_term=
+              - listitem [ref=e560]:
+                - link "會員登記" [ref=e561] [cursor=pointer]:
+                  - /url: /registration/register.htm
+          - generic [ref=e562]:
+            - generic [ref=e563]: 其他地區
+            - list [ref=e564]:
+              - listitem [ref=e565]:
+                - link "开饭喇 大湾区" [ref=e566] [cursor=pointer]:
+                  - /url: https://www.openrice.com.cn/
+              - listitem [ref=e567]:
+                - link "開飯喇 澳門" [ref=e568] [cursor=pointer]:
+                  - /url: https://www.openrice.com/zh/macau
+              - listitem [ref=e569]:
+                - link "開飯喇 台灣" [ref=e570] [cursor=pointer]:
+                  - /url: https://tw.openrice.com/
+              - listitem [ref=e571]:
+                - link "開飯喇 日本" [ref=e572] [cursor=pointer]:
+                  - /url: https://jp.openrice.com/zh/tokyo-kanto
+              - listitem [ref=e573]:
+                - link "OpenRice Thailand" [ref=e574] [cursor=pointer]:
+                  - /url: https://th.openrice.com/en/bangkok
+              - listitem [ref=e575]:
+                - link "OpenRice Singapore" [ref=e576] [cursor=pointer]:
+                  - /url: https://sg.openrice.com/en/singapore
+              - listitem [ref=e577]:
+                - link "OpenRice Philippines" [ref=e578] [cursor=pointer]:
+                  - /url: https://ph.openrice.com/en/manila
+          - generic [ref=e579]:
+            - generic [ref=e580]: 更多
+            - list [ref=e581]:
+              - listitem [ref=e582]:
+                - link "關於我們" [ref=e583] [cursor=pointer]:
+                  - /url: https://www.openrice.com/info/aboutus/index.html
+              - listitem [ref=e584]:
+                - link "聯絡我們" [ref=e585] [cursor=pointer]:
+                  - /url: /zh/hongkong/restaurant/opinion.htm
+              - listitem [ref=e586]:
+                - link "FAQ" [ref=e587] [cursor=pointer]:
+                  - /url: https://campaign.openrice.com/faq/
+              - listitem [ref=e588]:
+                - link "私隱政策" [ref=e589] [cursor=pointer]:
+                  - /url: /info/tnc/or-pp-tc.html
+              - listitem [ref=e590]:
+                - link "條款和細則" [ref=e591] [cursor=pointer]:
+                  - /url: /info/tnc/or-terms-tc.html
+              - listitem [ref=e592]:
+                - link "版權政策" [ref=e593] [cursor=pointer]:
+                  - /url: /info/tnc/OR-copyright-terms_tc.html
+              - listitem [ref=e594]:
+                - link "商家服務條款" [ref=e595] [cursor=pointer]:
+                  - /url: https://www.openrice.com/info/tnc/terms-of-merchant-services-tc.html
+              - listitem [ref=e596]:
+                - link "就業機會" [ref=e597] [cursor=pointer]:
+                  - /url: https://s.openrice.com/QrbO0000000Zm1Yk3mw
+        - generic [ref=e599]:
+          - text: OpenRice《開飯喇！》為香港最受歡迎飲食資訊媒體並已覆蓋多個亞洲地區，提供最新最全面的餐廳資料、食評及評分。配合網上訂座、餐飲券、外賣自取及OpenRice Pay埋單等多元化餐飲服務，讓你輕鬆搜尋及享用地道美食及最佳餐廳！
+          - text: © 2026 Openrice Group Inc. All Rights Reserved. 版權所有 不得轉載
+          - text: 如您發現含有侵犯版權、商標、商業內容或其他不當的內容，請
+          - link "按此" [ref=e600] [cursor=pointer]:
+            - /url: mailto:copyright@openrice.com
+          - text: 向我們檢舉。

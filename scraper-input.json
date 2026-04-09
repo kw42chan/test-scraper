@@ -1,0 +1,9 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.openrice.com/zh/hongkong/r-%E9%BB%9E%E5%BF%83%E5%88%B0-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-%E9%BB%9E%E5%BF%83-r791584"
+    }
+  ],
+  "maxPages": 1,
+  "pageFunction": "async (context) => {\n    const { page, request } = context;\n    await page.waitForSelector('body', { timeout: 15000 }).catch(() => {});\n    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));\n    await new Promise(r => setTimeout(r, 3000));\n    const html = await page.content();\n    return { htmlLength: html.length, url: request.url };\n}"
+}
